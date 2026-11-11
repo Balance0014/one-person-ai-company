@@ -4,6 +4,8 @@
 
 **Eight lessons from running a one-person company on 18 Claude Code sessions and about 20 scheduled AI jobs. Each one came from something that broke.**
 
+This playbook is for solopreneurs and indie hackers who want to run a one-person company with Claude Code sessions and scheduled AI jobs, and who have already been burned by an agent calling something "done" when it hadn't shipped, or by a session dying and taking its context with it.
+
 I run a one-person company. On October 28, 2026, the date of the snapshot this repo documents, my agents were 18 long-running Claude Code sessions (one coordinating session I call HQ, four lead sessions that each run an area, and one session per project under them) and about 20 scheduled jobs, each with its own prompt. They wrote crypto and AI research briefs, did data and product research, and built and monitored [GapMine](https://gapmine.com), a product I'm working on. Most of their output landed in a group chat I read every morning.
 
 This repo is the setup I ended up with: how the agents are organized, how work survives a cleared session, how I know what actually shipped, and which rules a machine enforces. It's eight short chapters, templates, four Python checks with no dependencies, and an agent skill that helps you set it up in your repo.
@@ -131,6 +133,20 @@ All paths come from `ops.config.json`, so nothing's hard-coded. The tests check 
 - `rules_check.py` only checks that a gate's script exists and contains your marker string. It can't prove the script is wired into a hook.
 - Nothing runs on its own. You wire the checks into your hooks, cron jobs, or CI. The rule registry template starts every rule as `advisory` until you do, except R-01, which `dispatch.py` enforces itself.
 - Times use a fixed UTC offset (`timezone_offset_hours`), so update it when daylight saving time changes.
+
+## FAQ
+
+**Who is this for?**  
+People running, or about to run, a one-person company with AI agents — especially Claude Code sessions and scheduled jobs. You only need Python 3.9+ to try the checks; the agent skill also needs Node.js 22.20 or newer.
+
+**Is this a product I install, or a method I copy?**  
+Both. The repo is eight short chapters, templates, four Python checks with no dependencies, and an agent skill that helps you set the structure up in your own repo. The scripts are small rewrites of the author's setup, not the production code tied to his servers.
+
+**Do the checks call a model?**  
+No. `dispatch.py`, `handoff_check.py`, `reconcile.py`, and `rules_check.py` make zero model calls.
+
+**Will this run on its own after I copy it?**  
+No. You wire the checks into your hooks, cron jobs, or CI. The rule registry template starts every rule as `advisory` until you do, except R-01, which `dispatch.py` enforces itself.
 
 ## About me
 
