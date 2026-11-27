@@ -1,4 +1,4 @@
-# One-Person AI Company
+# One-Person AI Company: a playbook for running a company on AI agents
 
 **English** · [中文](README.zh-CN.md) · by [Balance Zhao](https://x.com/balance0014)
 
@@ -142,6 +142,18 @@ All paths come from `ops.config.json`, so nothing's hard-coded. The tests check 
 
 ## FAQ
 
+**What is a one-person AI company?**  
+Here it means one person running the business while AI agents do the recurring work: research, writing, building and monitoring. On October 28, 2026, mine was 18 long-running Claude Code sessions and about 20 scheduled jobs. This repo is how that setup is organized and checked.
+
+**How do I build a one-person AI business?**  
+This repo won't help you pick the business. It covers running it once agents do the work: who gives each agent its tasks ([chapters 1](playbook/01-org-chart.md) and [2](playbook/02-dispatch-ledger.md)), how work survives a cleared session ([3](playbook/03-handoff-records.md)), how you know what actually shipped ([4](playbook/04-one-judge-per-question.md) and [5](playbook/05-definition-of-done.md)), and how to keep a shared plan limit from starving the jobs that matter ([6](playbook/06-quota-budget.md)).
+
+**How do I manage multiple Claude Code sessions at once?**  
+Give them an org chart instead of having every session report to you: one coordinating session, a few lead sessions that each own an area, and one session per project under them ([chapter 1](playbook/01-org-chart.md)). Tasks go in a ledger, not chat ([chapter 2](playbook/02-dispatch-ledger.md)), and each session keeps a handoff record so a fresh session can take over ([chapter 3](playbook/03-handoff-records.md)).
+
+**How do I know my scheduled AI jobs actually delivered?**  
+Don't ask the agent. `reconcile.py` compares a list of what should arrive and when with a log written by whatever sends the output, and reports what's late or missing. It makes no model calls.
+
 **Who is this for?**  
 People running, or about to run, a one-person company with AI agents — especially Claude Code sessions and scheduled jobs. You only need Python 3.9+ to try the checks; the agent skill also needs Node.js 22.20 or newer.
 
@@ -164,4 +176,13 @@ MIT
 
 ---
 
-**More from [Balance Zhao](https://github.com/Balance0014):** [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) (open for submissions) · [claim-check](https://github.com/Balance0014/claude-code-claim-check) · [when-to-clear](https://github.com/Balance0014/claude-code-when-to-clear) · [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) · [reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder)
+<!-- more-from:start -->
+## More from Balance Zhao
+
+Open-source tools by [Balance Zhao](https://github.com/Balance0014), an AI and crypto creator who researches post-quantum blockchains. New tools are posted on [X @balance0014](https://x.com/balance0014).
+
+- **Crypto research:** [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) · [Rug-pull and honeypot checker bot for Telegram](https://github.com/Balance0014/telegram-rug-checker) · [Bitcoin and economic cycle dashboard](https://github.com/Balance0014/cycle-board-public)
+- **Claude Code and AI agents:** [Claude Code Stop hook that checks "done" claims](https://github.com/Balance0014/claude-code-claim-check) · [Claude Code token usage report and /clear reminder](https://github.com/Balance0014/claude-code-when-to-clear) · **One-person AI company playbook** (this repo)
+- **AI video and content:** [Explainer video skill for coding agents](https://github.com/Balance0014/source-to-explainer-video) · [AI pet video storyboard skill](https://github.com/Balance0014/ai-pet-short-video-director) · [Translate English videos to Chinese subtitles](https://github.com/Balance0014/video-translation-x-post) · [Trending GitHub projects to X posts](https://github.com/Balance0014/github-to-x-posts)
+- **Finding users:** [Reddit lead finder Chrome extension](https://github.com/Balance0014/reddit-lead-finder)
+<!-- more-from:end -->
