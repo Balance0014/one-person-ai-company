@@ -1,8 +1,14 @@
 # One-Person AI Company
 
-**English** · [中文](README.zh-CN.md)
+**English** · [中文](README.zh-CN.md) · by [Balance Zhao](https://x.com/balance0014)
 
 **Eight lessons from running a one-person company on 18 Claude Code sessions and about 20 scheduled AI jobs. Each one came from something that broke.**
+
+```bash
+npx skills add https://github.com/Balance0014/one-person-ai-company
+```
+
+Then tell your agent: *"Set up the one-person AI company structure in this repo."* More in [Use it in your own repo](#use-it-in-your-own-repo).
 
 This playbook is for solopreneurs and indie hackers who want to run a one-person company with Claude Code sessions and scheduled AI jobs, and who have already been burned by an agent calling something "done" when it hadn't shipped, or by a session dying and taking its context with it.
 

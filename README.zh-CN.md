@@ -1,8 +1,14 @@
 # 一人 AI 公司
 
-[English](README.md) · **中文**
+[English](README.md) · **中文** · 作者 [Balance Zhao](https://x.com/balance0014)
 
 **一个人用 18 个 Claude Code 会话、约 20 个定时 AI 任务开公司，翻过车之后总结的 8 条经验。**
+
+```bash
+npx skills add https://github.com/Balance0014/one-person-ai-company
+```
+
+装好后对你的 agent 说：*「在这个仓库里把一人 AI 公司的结构搭起来。」*详见[用到你自己的仓库](#用到你自己的仓库)。
 
 我一个人开公司。2026 年 10 月 28 日（本仓库记录的就是这一天的状态），干活的是 18 个长期在跑的 Claude Code 会话（一个我叫它「总部」的统筹会话、四个分管不同方向的负责人会话，以及它们手下每个项目各一个会话），外加大约 20 个定时任务，各有各的提示词。当时它们写加密货币和 AI 方向的研究简报，做数据和产品调研，开发、监控我在做的产品 [GapMine](https://gapmine.com)。产出大多发到一个群里，我每天早上看。
 
